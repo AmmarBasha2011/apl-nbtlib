@@ -1,0 +1,20 @@
+{
+  "name": "nbtlib",
+  "package": "nbtlib",
+  "version": "1.0.0",
+  "title": "مكتبة nbtlib — مكتبة nbtlib للغة APL للغة APL",
+  "description": "مكتبة nbtlib للغة APL. كلمات عربية للغة APL تلف حزمة nbtlib.",
+  "entry": "nbtlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nbtlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nbtlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nbtlib"
+}

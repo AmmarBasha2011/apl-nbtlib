@@ -3,7 +3,7 @@
  "package": "nbtlib",
  "version": "1.0.0",
  "title": "مكتبة nbtlib للغة APL",
- "description": "مكتبة nbtlib للغة APL. كلمات عربية للغة APL تلف حزمة nbtlib.",
+ "description": "قراءة بيانات NBT وتعديلها بأسماء عربية: الوسوم والمسارات والمخططات.",
  "entry": "nbtlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
